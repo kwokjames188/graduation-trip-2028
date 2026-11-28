@@ -1887,7 +1887,7 @@ export default function ItineraryDayTimeline({
                   <div className="mt-4 grid items-start gap-4 sm:grid-cols-[minmax(0,200px)_minmax(0,1fr)]">
                     <div className="relative aspect-[4/3] overflow-hidden rounded-md">
                       <Image
-                        src="/itinerary/kusacafe.webp"
+                        src="/itinerary/Kusasenrikohi.webp"
                         alt={t("itineraryDayFour.lunch.options2.imageAlt")}
                         fill
                         sizes="(min-width: 640px) 200px, 100vw"
