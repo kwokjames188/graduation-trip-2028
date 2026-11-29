@@ -67,15 +67,24 @@
     "itineraryTitle": "Day-by-Day Itinerary",
     "itineraryDateNav": "Trip dates",
     "itineraryDayLabel": "Day {day}",
+    "itineraryDayPlaceholderTitle": "Day {day}",
+    "itineraryDayPlaceholderDescription": "Schedule coming soon...",
     "itineraryDayFivePlans": "Day 5 plans",
     "itineraryHuisTenBoschPlan": "Huis Ten Bosch Plan",
     "itineraryUnzenOnsenPlan": "Unzen Onsen Plan",
     "itineraryDayFiveHuisTenBoschTitle": "Day 5: Spend a Day in the Netherlands Theme Park, Huis Ten Bosch",
     "itineraryDayFiveUnzenOnsenTitle": "Day 5: Shimabara Castle, Hidden Onsen Town \"Unzen Hells\"",
+    "itineraryDaySixPlans": "Day 6 plans",
+    "itineraryDaySixHuisTenBoschTitle": "Day 6: Kujukushima Pearl Sea Resort & Toward Nagasaki City",
+    "itineraryDaySixUnzenOnsenTitle": "Day 6: Last Minutes in Unzen Onsen & Toward Nagasaki City",
+    "itineraryDaySixHuisTenBoschDescription": "Spend another day enjoying Huis Ten Bosch's attractions, dining, gardens, and evening illuminations.",
+    "itineraryDaySixUnzenOnsenDescription": "Continue exploring Shimabara Castle and the Unzen area, including Unzen Hells and Unzen Onsen.",
     "itineraryScheduleComingSoon": "Schedule coming soon...",
     "itineraryNextDay": "Continue to Day 2",
     "itineraryNextDayThree": "Continue to Day 3",
     "itineraryNextDayFour": "Continue to Day 4",
+    "itineraryNextDayFive": "Continue to Day 5",
+    "itineraryNextDaySix": "Continue to Day 6",
     "itineraryTimeRequired": "Time required: {duration}",
     "itineraryDayOne": {
       "title": "Day 1: Arrival in Hiroshima & Peace Memorial Park",
@@ -481,6 +490,83 @@
         "descriptionNote": "※ Main Store located in Shinshigaichi, possible to visit with shopping at Shimotori",
         "googleMaps": "Google Maps"
       }
+    },
+    "itineraryDayFive": {
+      "breakfast": {
+        "title": "Breakfast",
+        "hotel": "THE BLOSSOM KUMAMOTO",
+        "trainDuration": "2 hrs",
+        "description": "THE BLOSSOM KUMAMOTO serves a Japanese-Western buffet breakfast on the 9th floor at Senzanbansui. Featuring fresh Kumamoto ingredients, highlights include sea bream ochazuke, horse meat curry, mustard lotus root, roast beef, croissants, and Aso milk."
+      },
+      "Huistenbosch": {
+        "title": "Huis Ten Bosch",
+        "walkFrom": "About 7 min walk from the Huis Ten Bosch Station",
+        "duration": "8 hrs~",
+        "walkDuration": "Within the Park",
+        "imageAlt": "Huistenbosch",
+        "description": "Huis Ten Bosch is a sprawling theme park in Sasebo, Nagasaki, Japan, faithfully recreating a 17th-century Dutch town. Named after a Dutch royal palace, it features authentic architecture, picturesque canals, seasonal flower gardens, windmills, and museums, alongside thrilling attractions, illuminated night displays, and European-style hotels for a full resort experience.",
+        "sightseeingOptionsTitle": "Sightseeing Options",
+        "Domtoren": {
+          "title": "Domtoren",
+          "imageAlt": "Domtoren, Huis Ten Bosch",
+          "description": "The Domtoren is a iconic landmark in Huis Ten Bosch, resembling a traditional Dutch windmill. It offers visitors a unique perspective of the park and serves as a popular gathering point for photos and relaxation."
+        },
+        "Palace": {
+          "title": "Palace Huis Ten Bosch",
+          "imageAlt": "Palace Huis Ten Bosch",
+          "description": "Palace Huis Ten Bosch is a faithful full-scale replica of the Dutch royal family’s residence in The Hague, built with royal permission. Located in the park's Harbour Zone, it houses an art museum featuring ornate European rooms and overlooks a realized 18th-century Dutch Baroque garden."
+        },
+        "Eva": {
+          "title": "EVANGELION THE RIDE -8K-",
+          "imageAlt": "EVANGELION THE RIDE -8K-, Huis Ten Bosch",
+          "description": "EVANGELION THE RIDE -8K- is Japan’s first 8K Evangelion flying theater attraction, located in Huis Ten Bosch’s Attraction Town. Featuring an original story set across the park’s European streets, it pairs a giant 180-degree LED dome screen with synchronized motion seats, wind, and sensory effects during fierce Angel battles."
+        },
+        "Carousel": {
+          "title": "Sky Carousel",
+          "imageAlt": "Sky Carousel, Huis Ten Bosch",
+          "description": "The Sky Carousel is Japan’s first three-story merry-go-round, standing 15 meters tall in Huis Ten Bosch’s Attraction Town. Featuring ornate Italian-made carriages and gondolas inspired by mythology, its top floor offers panoramic views of the park’s European streets and canals by day, transforming into a dazzling champagne-gold display at night."
+        },
+        "Hayate": {
+          "title": "Sky Rail Coaster -Hayate-",
+          "imageAlt": "Sky Rail Coaster -Hayate-, Huis Ten Bosch",
+          "description": "Sky Rail Coaster -Hayate- is a thrilling single-rider suspended rail coaster in Huis Ten Bosch’s Adventure Park. Launching from 11 meters high, riders glide along a 250-meter winding track through the forest canopy, swinging side to side while enjoying scenic treetop views."
+        },
+        "PANORAMA": {
+          "title": "PANORAMA RUSH",
+          "imageAlt": "PANORAMA RUSH, Huis Ten Bosch",
+          "description": "PANORAMA RUSH is Huis Ten Bosch’s first-ever roller coaster, debuting in Spring 2027 in the Art Garden. Featuring a 1-kilometer track, a 30-meter summit, and Western Japan’s first linear launch at 75 km/h, riders soar past panoramic views of European streets, Omura Bay, and dazzling night illuminations."
+        }
+      },
+      "Dining": {
+        "title": "Lunch & Dinner",
+        "name": "Huis Ten Bosch",
+        "imageAlt": "Huis Ten Bosch",
+        "description": "Dining in Huis Ten Bosch spans over 40 restaurants and cafes offering European and Nagasaki specialties. Highlights include authentic Dutch cheese fondue, hearty Sasebo burgers, fresh local seafood, lemon steak, fine hotel dining, and seasonal Miffy-themed sweets served along scenic canals and open-air European plazas."
+      },
+      "light": {
+        "title": "Nighttime Illuminations & Shows",
+        "name": "Shower of Lights",
+        "imageAlt": "Huis Ten Bosch",
+        "description": "Shower of Lights is Huis Ten Bosch’s signature nightly entertainment spectacle in the Art Garden. Blending live vocals and classical musicians with towering water fountains, dazzling searchlights, and colorful illuminations, the show culminates in a breathtaking fireworks finale that illuminates the park’s European nightscape."
+      },
+      "accommodation": {
+        "title": "Accommodation",
+        "name": "Hotel Okura JR Huis Ten Bosch",
+        "imageAlt": "Hotel Okura JR Huis Ten Bosch",
+        "description": "Modeled after Amsterdam Central Station, Hotel Okura JR Huis Ten Bosch is a luxury resort hotel located right outside Nagasaki’s Huis Ten Bosch theme park. Steps from the JR station, it features spacious European-style rooms, diverse dining options, and natural mineral hot springs, blending refined Japanese hospitality with unmatched park convenience.",
+        "otherOptionsTitle": "Other Accommodation options",
+        "Nikko": {
+          "name": "Hotel Nikko Huis Ten Bosch",
+          "imageAlt": "Hotel Nikko Huis Ten Bosch",
+          "description": "Surrounded by lush greenery, Hotel Nikko Huis Ten Bosch is an official resort hotel located right beside Nagasaki’s Huis Ten Bosch theme park. Offering a dedicated private park entrance, it features relaxing Japanese-style public baths, diverse dining options, and comfortable rooms, making it an ideal, convenient base for families and park visitors."
+        },
+        "Haag": {
+          "name": "Hotel Den Haag Huis Ten Bosch",
+          "imageAlt": "Hotel Den Haag Huis Ten Bosch",
+          "description": "Overlooking tranquil Omura Bay, Hotel Den Haag Huis Ten Bosch is a serene oceanfront resort inside Nagasaki’s Huis Ten Bosch theme park. Featuring European-inspired rooms, free shuttle buses, and all-inclusive dining showcasing local specialties, it offers a peaceful seaside retreat with prime views of the park’s dazzling seasonal fireworks displays."
+        }
+      },
+      "FerryDuration": "Coming soon..."
     },
     "spotsTitle": "Top Spots & Food",
     "budgetTitle": "To-do list",

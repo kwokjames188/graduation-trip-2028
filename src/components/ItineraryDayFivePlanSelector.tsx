@@ -1,9 +1,9 @@
 "use client";
 
-import { useState } from "react";
-
 type ItineraryDayFivePlanSelectorProps = {
   label: string;
+  selectedPlan: "huis-ten-bosch" | "unzen-onsen";
+  onPlanChange: (plan: "huis-ten-bosch" | "unzen-onsen") => void;
   huisTenBoschLabel: string;
   unzenOnsenLabel: string;
   huisTenBoschTitle: string;
@@ -12,15 +12,13 @@ type ItineraryDayFivePlanSelectorProps = {
 
 export default function ItineraryDayFivePlanSelector({
   label,
+  selectedPlan,
+  onPlanChange,
   huisTenBoschLabel,
   unzenOnsenLabel,
   huisTenBoschTitle,
   unzenOnsenTitle,
 }: ItineraryDayFivePlanSelectorProps) {
-  const [selectedPlan, setSelectedPlan] = useState<"huis-ten-bosch" | "unzen-onsen">(
-    "huis-ten-bosch",
-  );
-
   return (
     <div
       role="group"
@@ -30,7 +28,7 @@ export default function ItineraryDayFivePlanSelector({
       <button
         type="button"
         aria-pressed={selectedPlan === "huis-ten-bosch"}
-        onClick={() => setSelectedPlan("huis-ten-bosch")}
+        onClick={() => onPlanChange("huis-ten-bosch")}
         className={`rounded-full border px-5 py-3 font-semibold transition-colors ${
           selectedPlan === "huis-ten-bosch"
             ? "border-sky-600 bg-sky-600 text-white shadow-sm"
@@ -42,7 +40,7 @@ export default function ItineraryDayFivePlanSelector({
       <button
         type="button"
         aria-pressed={selectedPlan === "unzen-onsen"}
-        onClick={() => setSelectedPlan("unzen-onsen")}
+        onClick={() => onPlanChange("unzen-onsen")}
         className={`rounded-full border px-5 py-3 font-semibold transition-colors ${
           selectedPlan === "unzen-onsen"
             ? "border-sky-600 bg-sky-600 text-white shadow-sm"

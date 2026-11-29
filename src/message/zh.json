@@ -67,15 +67,24 @@
     "itineraryTitle": "每日行程安排",
     "itineraryDateNav": "旅行日期",
     "itineraryDayLabel": "第 {day} 天",
+    "itineraryDayPlaceholderTitle": "第 {day} 天",
+    "itineraryDayPlaceholderDescription": "每日行程即將推出。",
     "itineraryDayFivePlans": "第 5 天方案",
     "itineraryHuisTenBoschPlan": "豪斯登堡方案",
     "itineraryUnzenOnsenPlan": "雲仙溫泉方案",
     "itineraryDayFiveHuisTenBoschTitle": "第 5 天：在荷蘭主題樂園豪斯登堡度過一天",
     "itineraryDayFiveUnzenOnsenTitle": "第 5 天：島原城、隱秘避暑溫泉街「雲仙地獄」",
+    "itineraryDaySixPlans": "第 6 天方案",
+    "itineraryDaySixHuisTenBoschTitle": "第 6 天：繼續探索豪斯登堡",
+    "itineraryDaySixUnzenOnsenTitle": "第 6 天：繼續探索島原城與雲仙溫泉",
+    "itineraryDaySixHuisTenBoschDescription": "繼續享受豪斯登堡的景點、美食、花園與夜間燈光。",
+    "itineraryDaySixUnzenOnsenDescription": "繼續探索島原城及雲仙地區，包括雲仙地獄與雲仙溫泉。",
     "itineraryScheduleComingSoon": "每日行程即將推出。",
     "itineraryNextDay": "前往第 2 天行程",
     "itineraryNextDayThree": "前往第 3 天行程",
     "itineraryNextDayFour": "前往第 4 天行程",
+    "itineraryNextDayFive": "前往第 5 天行程",
+    "itineraryNextDaySix": "前往第 6 天行程",
     "itineraryTimeRequired": "所需時間：{duration}",
     "itineraryDayOne": {
       "title": "第 1 天：抵達廣島與和平紀念公園",
@@ -482,6 +491,102 @@
         "googleMaps": "Google Maps"
       }
       
+    },
+    "itineraryDayFive": {
+      "breakfast": {
+        "title": "早餐",
+        "hotel": "THE BLOSSOM KUMAMOTO",
+        "trainDuration": "約 2 小時",
+        "description": "THE BLOSSOM KUMAMOTO 位於千山萬水 9 樓，提供日式與西式自助早餐。可品嚐鯛魚茶泡飯、馬肉咖哩、芥末蓮藕、烤牛肉、可頌及阿蘇牛乳等熊本在地食材。",
+        "hotelCheckout": "享用早餐後辦理退房。"
+      },
+      "Huistenbosch": {
+        "title": "豪斯登堡",
+        "walkFrom": "從豪斯登堡站步行約 7 分鐘",
+        "duration": "約 8 小時",
+        "walkDuration": "園區內移動",
+        "imageAlt": "豪斯登堡",
+        "description": "豪斯登堡是位於長崎縣佐世保市的廣大型主題樂園，忠實重現 17 世紀荷蘭小鎮。園區以荷蘭王室宮殿命名，融合地道建築、迷人運河、季節花園、風車及博物館，以及刺激的遊樂設施、夜間燈光及歐洲風格飯店，帶來完整的度假體驗。",
+        "sightseeingOptionsTitle": "觀光選項",
+        "Domtoren": {
+          "title": "主教堂塔",
+          "imageAlt": "豪斯登堡主教堂塔",
+          "description": "主教堂塔是豪斯登堡的代表性地標，外觀彷彿傳統荷蘭風車。遊客可藉此獲得園區獨特的全景視角，也是拍照及休憩的熱門集合點。"
+        },
+        "Palace": {
+          "title": "豪斯登堡宮殿",
+          "imageAlt": "豪斯登堡宮殿",
+          "description": "豪斯登堡宮殿在荷蘭王室許可下，依海牙荷蘭王室住所原尺寸忠實重建。宮殿位於園區港灣區內，館內展示華麗的歐洲風格展室，並俯瞰經重現的 18 世紀荷蘭巴洛克花園。"
+        },
+        "Eva": {
+          "title": "EVANGELION THE RIDE -8K-",
+          "imageAlt": "豪斯登堡 EVANGELION THE RIDE -8K-",
+          "description": "EVANGELION THE RIDE -8K- 是日本首個 8K 福音戰士飛行劇院設施，位於豪斯登堡的遊樂設施城。以園區歐洲街道為舞台的原創故事，結合約 180 度巨型 LED 球幕、連動動感座椅、風及感官效果，帶來激烈的使徒戰鬥體驗。"
+        },
+        "Carousel": {
+          "title": "天空旋轉木馬",
+          "imageAlt": "豪斯登堡天空旋轉木馬",
+          "description": "天空旋轉木馬是日本首座三層旋轉木馬，高 15 公尺，位於豪斯登堡遊樂設施城。它採用義大利製的華麗馬車及神話主題吊艙，頂層白天可俯瞰園區歐洲街道與運河，夜間則會變身為璀璨奪目的香檳金光展示。"
+        },
+        "Hayate": {
+          "title": "空中軌道過山車－疾風",
+          "imageAlt": "豪斯登堡空中軌道過山車－疾風",
+          "description": "空中軌道過山車－疾風是豪斯登堡冒險公園中刺激的單人懸吊式軌道遊樂設施。乘客從 11 公尺高處發射，沿著長 250 公尺的蜿蜒軟木軌道穿過樹冠，在左右擺動中欣賞樹頂美景。"
+        },
+        "PANORAMA": {
+          "title": "PANORAMA RUSH",
+          "imageAlt": "豪斯登堡 PANORAMA RUSH",
+          "description": "PANORAMA RUSH 是豪斯登堡首座過山車，預定於 2027 年春季在藝術花園正式登場。軌道全長 1 公里，最高點達 30 公尺，採用西日本首座時速 75 公里的直線發射設施，乘客可俯瞰歐洲街道、大村灣及耀眼夜間燈光。"
+        }
+      },
+      "Dining": {
+        "title": "午餐與晚餐",
+        "name": "豪斯登堡",
+        "imageAlt": "豪斯登堡",
+        "description": "豪斯登堡園內有超過 40 家餐廳及咖啡館，提供歐洲料理與長崎特色美食。精選包括正宗荷蘭芝士火鍋、佐世保漢堡、新鮮當地海鮮、檸檬牛排、高級飯店料理，以及季節限定米飛兔甜點，全部可於風景優美的運河與露天歐洲廣場旁享用。"
+      },
+      "light": {
+        "title": "夜間燈光秀與表演",
+        "name": "光之雨",
+        "imageAlt": "豪斯登堡",
+        "description": "光之雨是豪斯登堡藝術花園每晚最具代表性的娛樂節目。節目結合現場歌聲與古典樂手、雄偉噴泉、炫目探照燈及多彩燈光，最後以精彩煙火點亮園區的歐洲夜景。"
+      },
+      "accommodation": {
+        "title": "住宿",
+        "name": "JR 豪斯登堡大倉飯店",
+        "imageAlt": "JR 豪斯登堡大倉飯店",
+        "description": "JR 豪斯登堡大倉飯店以阿姆斯特丹中央車站為設計藍本，位於長崎豪斯登堡主題樂園正門外，是一間高級度假飯店。飯店距離 JR 車站僅幾步之遙，設有寬敞的歐洲風客房、多元餐飲及天然礦物溫泉，融合精緻日式款待與無與倫比的園區便利性。",
+        "otherOptionsTitle": "其他住宿選擇",
+        "Nikko": {
+          "name": "豪斯登堡日航飯店",
+          "imageAlt": "豪斯登堡日航飯店",
+          "description": "豪斯登堡日航飯店被鬱鬱葱葱的綠意環繞，位於長崎豪斯登堡主題樂園旁，是園區官方度假飯店。飯店設有園區專屬私人入口、舒適的日式公共浴場、多元餐飲及舒適客房，是家庭旅客及園區遊客便利的理想下榻地。"
+        },
+        "Haag": {
+          "name": "豪斯登堡海牙飯店",
+          "imageAlt": "豪斯登堡海牙飯店",
+          "description": "豪斯登堡海牙飯店俯瞰寧靜的大村灣，位於長崎豪斯登堡主題樂園內，是一間安詳的海邊度假飯店。飯店設有歐洲風格客房、免費接駁巴士及展示在地特色美食的全包式餐飲，是欣賞園區季節煙火的最佳海濱據點。"
+        }
+      },
+      "ShimabaraCastle": {
+        "title": "島原城",
+        "duration": "1～2 小時",
+        "description": "島原城是一座俯瞰島原半島的白色復原城堡。參觀天守閣與島原武士、城下町的歷史，並欣賞雲仙岳方向的景觀。"
+      },
+      "UnzenHells": {
+        "title": "雲仙地獄",
+        "duration": "1～1.5 小時",
+        "description": "雲仙地獄是雲仙溫泉中心區域的一片火山噴氣孔與硫磺泉景觀。沿著步道觀賞湯煙、熱池及鮮明的地熱地貌。"
+      },
+      "UnzenOnsen": {
+        "title": "雲仙溫泉",
+        "trainDuration": "約 2 小時",
+        "busDuration": "約 1 小時",
+        "walkDuration": "步行約 10 分鐘",
+        "duration": "約 2 小時",
+        "description": "雲仙溫泉是一座被火山景觀環繞的寧靜山間溫泉小鎮。傍晚漫步並享受溫泉，是完美的行程收尾。"
+      },
+      "FerryDuration": "即將推出……"
     },
     "spotsTitle": "必去景點與美食",
     "budgetTitle": "待辦事項",

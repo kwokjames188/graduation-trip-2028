@@ -67,15 +67,24 @@
     "itineraryTitle": "日程スケジュール",
     "itineraryDateNav": "旅行日程",
     "itineraryDayLabel": "{day}日目",
+    "itineraryDayPlaceholderTitle": "{day}日目",
+    "itineraryDayPlaceholderDescription": "スケジュールは近日公開予定です。",
     "itineraryDayFivePlans": "5日目のプラン",
     "itineraryHuisTenBoschPlan": "ハウステンボスプラン",
     "itineraryUnzenOnsenPlan": "雲仙温泉プラン",
     "itineraryDayFiveHuisTenBoschTitle": "5日目：オランダをテーマにしたテーマパーク、ハウステンボスで一日を過ごす",
     "itineraryDayFiveUnzenOnsenTitle": "5日目：島原城、隠れた温泉街「雲仙地獄」",
+    "itineraryDaySixPlans": "6日目のプラン",
+    "itineraryDaySixHuisTenBoschTitle": "6日目：ハウステンボスをさらに満喫",
+    "itineraryDaySixUnzenOnsenTitle": "6日目：島原城と雲仙温泉をさらに満喫",
+    "itineraryDaySixHuisTenBoschDescription": "ハウステンボスのアトラクション、グルメ、庭園、夜のイルミネーションをさらに楽しみます。",
+    "itineraryDaySixUnzenOnsenDescription": "島原城と雲仙エリア（雲仙地獄、雲仙温泉）をさらに観光します。",
     "itineraryScheduleComingSoon": "スケジュールは近日公開予定です。",
     "itineraryNextDay": "2日目の行程へ進む",
     "itineraryNextDayThree": "3日目の行程へ進む",
     "itineraryNextDayFour": "4日目の行程へ進む",
+    "itineraryNextDayFive": "5日目の行程へ進む",
+    "itineraryNextDaySix": "6日目の行程へ進む",
     "itineraryTimeRequired": "所要時間：{duration}",
     "itineraryDayOne": {
       "title": "1日目：広島到着・平和記念公園",
@@ -481,6 +490,102 @@
         "descriptionNote": "※本店は新市街にあり、下通でのショッピングの際にも立ち寄りやすい場所に位置しています。",
         "googleMaps": "Google Maps"
       }
+    },
+    "itineraryDayFive": {
+      "breakfast": {
+        "title": "朝食",
+        "hotel": "THE BLOSSOM KUMAMOTO",
+        "trainDuration": "約2時間",
+        "description": "THE BLOSSOM KUMAMOTOでは、センザンバンスイの9階で和洋折衷のビュッフェ朝食を楽しめます。熊本県産の食材を使った鯛茶漬け、馬肉カレー、辛子れんこん、ローストビーフ、クロワッサン、阿蘇牛乳などが人気です。",
+        "hotelCheckout": "朝食後はホテルをチェックアウトします。"
+      },
+      "Huistenbosch": {
+        "title": "ハウステンボス",
+        "walkFrom": "ハウステンボス駅から徒歩約7分",
+        "duration": "約8時間",
+        "walkDuration": "園内の移動",
+        "imageAlt": "ハウステンボス",
+        "description": "ハウステンボスは長崎県佐世保市にある大規模なテーマパークで、17世紀のオランダの町並みを忠実に再現しています。オランダ王室の宮殿にちなんだ名称で、本格的な建築、絵になる運河、季節の花園、風車、博物館に加え、スリル満点のアトラクション、夜のイルミネーション、ヨーロッパ風ホテルなど、リゾート体験を丸ごと楽しめます。",
+        "sightseeingOptionsTitle": "観光オプション",
+        "Domtoren": {
+          "title": "ドムトールン",
+          "imageAlt": "ハウステンボスのドムトールン",
+          "description": "ドムトールンはハウステンボスの象徴的なランドマークで、伝統的なオランダの風車を彷彿とさせる塔です。園内を独特の視点から眺められるほか、写真撮影や休憩の人気スポットとして親しまれています。"
+        },
+        "Palace": {
+          "title": "パレス ハウステンボス",
+          "imageAlt": "パレス ハウステンボス",
+          "description": "パレス ハウステンボスは、オランダ王室の許可を得て、ハーグにある王族の邸宅を忠実に原寸大で再現した建物です。園内のハーバーゾーンに位置し、華麗なヨーロッパ調の部屋を再現した美術館があり、リアルに再現された18世紀のオランダバロック庭園を望めます。"
+        },
+        "Eva": {
+          "title": "EVANGELION THE RIDE -8K-",
+          "imageAlt": "ハウステンボスのEVANGELION THE RIDE -8K-",
+          "description": "EVANGELION THE RIDE -8K-は、日本初の8Kエヴァンゲリオンフライングシアター型アトラクションです。園内のヨーロッパ風の街並みを舞台にしたオリジナルストーリーと、約180度の巨大LEDドームスクリーン、連動するモーションシート、風、センシングエフェクトを組み合わせ、激しい使徒との戦いを体験できます。"
+        },
+        "Carousel": {
+          "title": "スカイカルーセル",
+          "imageAlt": "ハウステンボスのスカイカルーセル",
+          "description": "スカイカルーセルは、高さ15メートルの日本初の3階建てメリーゴーランドです。イタリア製の豪華な馬車や神話をモチーフにしたゴンドラを備え、最上階からはヨーロッパ風の街並みと運河を一望できます。夜はシャンパンゴールドに輝きます。"
+        },
+        "Hayate": {
+          "title": "スカイレールコースター「はやて」",
+          "imageAlt": "ハウステンボスのスカイレールコースター「はやて」",
+          "description": "スカイレールコースター「はやて」は、ハウステンボスのアドベンチャーパークにあるスリル満点のシングルライダー型吊り下げ式コースターです。高さ11メートルからスタートし、全長250メートルの曲線軌道を森の樹冠の中へと進み、左右に揺れながら樹上の景色を楽しめます。"
+        },
+        "PANORAMA": {
+          "title": "PANORAMA RUSH",
+          "imageAlt": "ハウステンボスのPANORAMA RUSH",
+          "description": "PANORAMA RUSHは、ハウステンボス初のジェットコースターで、2027年春にアートガーデンで開業予定です。全長約1キロメートル、高さ30メートルのコースで、西日本初となる時速75キロのリニア発射を採用し、ヨーロッパ風の街並み、大村湾、夜のイルミネーションを一望できます。"
+        }
+      },
+      "Dining": {
+        "title": "ランチ＆ディナー",
+        "name": "ハウステンボス",
+        "imageAlt": "ハウステンボス",
+        "description": "ハウステンボスには、ヨーロッパ料理や長崎の名物を提供する40以上のレストランやカフェがあります。本格的なオランダチーズフォンデュ、佐世保バーガー、新鮮な地元魚介、レモンステーキ、ホテルのレストラン、季節限定のミッフィースイーツなどを運河沿いやヨーロッパ風広場で楽しめます。"
+      },
+      "light": {
+        "title": "夜のイルミネーション＆ショー",
+        "name": "シャワー・オブ・ライト",
+        "imageAlt": "ハウステンボス",
+        "description": "シャワー・オブ・ライトは、アートガーデンで毎晩開催されるハウステンボスの代表的エンターテインメントです。ライブボーカルやクラシック演奏に、壮大な噴水、サーチライト、カラフルなイルミネーションを組み合わせ、最後は花火で園内のヨーロッパ風夜景を鮮やかに彩ります。"
+      },
+      "accommodation": {
+        "title": "宿泊施設",
+        "name": "ホテルオークラ JR ハウステンボス",
+        "imageAlt": "ホテルオークラ JR ハウステンボス",
+        "description": "アムステルダム中央駅をイメージしたホテルオークラ JR ハウステンボスは、長崎県ハウステンボスのすぐ外にある高級リゾートホテルです。JRハウステンボス駅から徒歩圏内で、広々としたヨーロッパ調の客室、多彩なレストラン、天然温泉を備え、日本ならではの洗練されたおもてなしと園内への抜群のアクセスを兼ね備えています。",
+        "otherOptionsTitle": "その他の宿泊施設",
+        "Nikko": {
+          "name": "ホテル日航ハウステンボス",
+          "imageAlt": "ホテル日航ハウステンボス",
+          "description": "緑豊かな環境に囲まれたホテル日航ハウステンボスは、長崎県ハウステンボスに隣接する公式リゾートホテルです。園内専用入口、くつろげる和風大浴場、多彩なレストラン、快適な客室を備えており、家族連れや園内観光客に便利な拠点です。"
+        },
+        "Haag": {
+          "name": "ホテル デンハーグ ハウステンボス",
+          "imageAlt": "ホテル デンハーグ ハウステンボス",
+          "description": "穏やかな大村湾を望むホテル デンハーグ ハウステンボスは、園内にある静かなオーシャンフロントリゾートです。ヨーロッパ風の客室、無料シャトルバス、地元の名物を味わえるオールインクルーシブダイニングを備え、季節の花火を眺める絶好の海辺の滞在を楽しめます。"
+        }
+      },
+      "ShimabaraCastle": {
+        "title": "島原城",
+        "duration": "1～2時間",
+        "description": "島原城は島原半島を望む復元された白亜の城です。天守閣、島原の武士と城下町の歴史、雲仙岳方面の眺望を楽しめます。"
+      },
+      "UnzenHells": {
+        "title": "雲仙地獄",
+        "duration": "1～1時間30分",
+        "description": "雲仙地獄は、雲仙温泉の中心に広がる噴気孔と硫黄泉の景勝地です。遊歩道を歩きながら、湯煙や鮮やかな地熱地帯を見学できます。"
+      },
+      "UnzenOnsen": {
+        "title": "雲仙温泉",
+        "trainDuration": "約2時間",
+        "busDuration": "約1時間",
+        "walkDuration": "約10分の徒歩",
+        "duration": "約2時間",
+        "description": "雲仙温泉は火山の景色に囲まれた静かな山間の温泉地です。夕方の散策や温泉で一日の旅を落ち着いて締めくくれます。"
+      },
+      "FerryDuration": "近日公開..."
     },
     "spotsTitle": "おすすめスポット・グルメ",
     "budgetTitle": "やること",

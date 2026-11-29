@@ -14,8 +14,10 @@ const dates = Array.from({ length: 14 }, (_, day) => {
 
 export default function ItineraryDateNav({
   selectedDay,
+  daySixPlan,
 }: {
   selectedDay: number;
+  daySixPlan?: "huis-ten-bosch" | "unzen-onsen";
 }) {
   const locale = useLocale();
   const t = useTranslations("Pages");
@@ -71,7 +73,7 @@ export default function ItineraryDateNav({
         >
           {longDateFormatter.format(selectedDate.date)}
         </time>
-        <ItineraryDayTimeline day={selectedDay} />
+        <ItineraryDayTimeline day={selectedDay} daySixPlan={daySixPlan} />
       </section>
 
       {selectedDay === 0 && (
@@ -103,6 +105,17 @@ export default function ItineraryDateNav({
             className="inline-flex items-center gap-2 rounded-full bg-sky-600 px-6 py-3 font-semibold text-white shadow-sm transition-colors hover:bg-sky-700"
           >
             {t("itineraryNextDayFour")}
+            <ArrowRight className="size-4" aria-hidden="true" />
+          </Link>
+        </div>
+      )}
+      {selectedDay === 3 && (
+        <div className="mt-8 flex justify-center">
+          <Link
+            href="/itinerary/5"
+            className="inline-flex items-center gap-2 rounded-full bg-sky-600 px-6 py-3 font-semibold text-white shadow-sm transition-colors hover:bg-sky-700"
+          >
+            {t("itineraryNextDayFive")}
             <ArrowRight className="size-4" aria-hidden="true" />
           </Link>
         </div>
