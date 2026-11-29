@@ -7,6 +7,7 @@ import { Link } from "@/i18n/routing";
 import Image from "next/image";
 import {
   ArrowRight,
+  BusFront,
   Clock3,
   Footprints,
   MapPin,
@@ -469,15 +470,30 @@ export default function ItineraryDay5() {
       ) : (
         <>
           <div className="mx-auto max-w-4xl">
-            <div className="relative ml-7 flex h-32 items-center border-l border-cyan-500 pl-10">
-              <span className="absolute -left-6 grid size-12 place-items-center rounded-full border border-cyan-500 bg-white text-slate-700">
-                <Ship className="size-6" aria-hidden="true" />
-              </span>
-              <span className="text-sm text-slate-700">
-                {t("itineraryDayFive.FerryDuration")}
-              </span>
-            </div>
+          <div className="relative ml-7 flex h-32 items-center border-l border-cyan-500 pl-10">
+            <span className="absolute -left-6 grid size-12 place-items-center rounded-full border border-cyan-500 bg-white text-slate-700">
+              <BusFront className="size-6" aria-hidden="true" />
+            </span>
+            <span className="text-sm text-slate-700">
+              {t("itineraryDayFive.busDuration1")}
+            </span>
           </div>
+          <div className="relative ml-7 flex h-32 items-center border-l border-cyan-500 pl-10">
+            <span
+              aria-hidden="true"
+              className="absolute -left-[5px] top-0 size-[10px] -translate-y-1/2 rounded-full border-2 border-cyan-500 bg-white"
+            />
+            <span className="absolute left-10 top-0 -translate-y-1/2 text-sm font-medium whitespace-nowrap text-slate-700">
+              {t("itineraryDayFive.stationName")}
+            </span>
+            <span className="absolute -left-6 grid size-12 place-items-center rounded-full border border-cyan-500 bg-white text-slate-700">
+              <Ship className="size-6" aria-hidden="true" />
+            </span>
+            <span className="text-sm text-slate-700">
+              {t("itineraryDayFive.ferryDuration")}
+            </span>
+          </div>
+        </div>
         </>
       )}
       <div className="mt-8 flex justify-center">

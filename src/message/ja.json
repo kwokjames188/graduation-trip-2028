@@ -585,7 +585,9 @@
         "duration": "約2時間",
         "description": "雲仙温泉は火山の景色に囲まれた静かな山間の温泉地です。夕方の散策や温泉で一日の旅を落ち着いて締めくくれます。"
       },
-      "FerryDuration": "近日公開..."
+      "ferryDuration": "Coming soon...",
+      "busDuration1": "Coming soon...",
+      "stationName" : "Coming soon..."
     },
     "spotsTitle": "おすすめスポット・グルメ",
     "budgetTitle": "やること",

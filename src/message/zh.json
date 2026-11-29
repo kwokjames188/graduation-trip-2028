@@ -586,7 +586,9 @@
         "duration": "約 2 小時",
         "description": "雲仙溫泉是一座被火山景觀環繞的寧靜山間溫泉小鎮。傍晚漫步並享受溫泉，是完美的行程收尾。"
       },
-      "FerryDuration": "即將推出……"
+      "ferryDuration": "Coming soon...",
+      "busDuration1": "Coming soon...",
+      "stationName" : "Coming soon..."
     },
     "spotsTitle": "必去景點與美食",
     "budgetTitle": "待辦事項",

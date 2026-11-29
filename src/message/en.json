@@ -566,7 +566,9 @@
           "description": "Overlooking tranquil Omura Bay, Hotel Den Haag Huis Ten Bosch is a serene oceanfront resort inside Nagasaki’s Huis Ten Bosch theme park. Featuring European-inspired rooms, free shuttle buses, and all-inclusive dining showcasing local specialties, it offers a peaceful seaside retreat with prime views of the park’s dazzling seasonal fireworks displays."
         }
       },
-      "FerryDuration": "Coming soon..."
+      "ferryDuration": "Coming soon...",
+      "busDuration1": "Coming soon...",
+      "stationName" : "Coming soon..."
     },
     "spotsTitle": "Top Spots & Food",
     "budgetTitle": "To-do list",
