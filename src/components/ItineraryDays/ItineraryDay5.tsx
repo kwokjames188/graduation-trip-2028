@@ -233,7 +233,7 @@ export default function ItineraryDay5() {
                   <div className="mt-4 grid items-start gap-4 sm:grid-cols-[minmax(0,200px)_minmax(0,1fr)]">
                     <figure className="relative aspect-[4/3] overflow-hidden rounded-md">
                       <Image
-                        src="/itinerary/PANORAMA.png"
+                        src="/itinerary/Panorama.png"
                         alt={t(
                           "itineraryDayFive.Huistenbosch.PANORAMA.imageAlt",
                         )}
